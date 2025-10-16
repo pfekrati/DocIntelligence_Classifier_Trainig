@@ -1,0 +1,56 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment & secrets
+.env
+*.secret
+*.key
+
+# IDE/editor
+.vscode/
+*.code-workspace
+
+# Logs & reports
+*.log
+logs/
+
+# pytest / coverage
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+# MyPy / Type checking
+.mypy_cache/
+.pytype/
+
+# Pylint
+.pylint.d/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Result artifacts (optional adjust)
+results/
+
+# Azure SAS or temp files
+*sas.txt
+
+# Ignore any generated json OCR outputs if placed locally
+*.ocr.json
